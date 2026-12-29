@@ -1,0 +1,1082 @@
+[
+ [
+  "móvil",
+  "tableta",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "portátil",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "televisor",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "reloj inteligente",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "consola",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "móvil",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "portátil",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "televisor",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "reloj inteligente",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "consola",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "tableta",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "televisor",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "reloj inteligente",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "consola",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "portátil",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "reloj inteligente",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "consola",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "televisor",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "reloj inteligente",
+  "consola",
+  "Dispositivo",
+  1
+ ],
+ [
+  "reloj inteligente",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "reloj inteligente",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "reloj inteligente",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "reloj inteligente",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "consola",
+  "ordenador",
+  "Dispositivo",
+  1
+ ],
+ [
+  "consola",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "consola",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "consola",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "ordenador",
+  "cámara digital",
+  "Dispositivo",
+  1
+ ],
+ [
+  "ordenador",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "ordenador",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "cámara digital",
+  "lector electrónico",
+  "Dispositivo",
+  1
+ ],
+ [
+  "cámara digital",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "lector electrónico",
+  "proyector",
+  "Dispositivo",
+  1
+ ],
+ [
+  "teclado",
+  "ratón",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "monitor",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "impresora",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "escáner",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "webcam",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "teclado",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "monitor",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "impresora",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "escáner",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "webcam",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "ratón",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "impresora",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "escáner",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "webcam",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "monitor",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "escáner",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "webcam",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "impresora",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "escáner",
+  "webcam",
+  "Periférico",
+  2
+ ],
+ [
+  "escáner",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "escáner",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "escáner",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "escáner",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "webcam",
+  "altavoz",
+  "Periférico",
+  2
+ ],
+ [
+  "webcam",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "webcam",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "webcam",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "altavoz",
+  "auriculares",
+  "Periférico",
+  2
+ ],
+ [
+  "altavoz",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "altavoz",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "auriculares",
+  "micrófono",
+  "Periférico",
+  2
+ ],
+ [
+  "auriculares",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "micrófono",
+  "mando",
+  "Periférico",
+  2
+ ],
+ [
+  "navegador",
+  "buscador",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "correo electrónico",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "red social",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "foro",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "blog",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "navegador",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "correo electrónico",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "red social",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "foro",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "blog",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "buscador",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "red social",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "foro",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "blog",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "correo electrónico",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "foro",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "blog",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "red social",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "foro",
+  "blog",
+  "Internet",
+  2
+ ],
+ [
+  "foro",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "foro",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "foro",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "foro",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "blog",
+  "chat",
+  "Internet",
+  2
+ ],
+ [
+  "blog",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "blog",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "blog",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "chat",
+  "videollamada",
+  "Internet",
+  2
+ ],
+ [
+  "chat",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "chat",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "videollamada",
+  "página web",
+  "Internet",
+  2
+ ],
+ [
+  "videollamada",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "página web",
+  "tienda online",
+  "Internet",
+  2
+ ],
+ [
+  "procesador",
+  "memoria RAM",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "disco duro",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "tarjeta gráfica",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "placa base",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "ventilador",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "procesador",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "disco duro",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "tarjeta gráfica",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "placa base",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "ventilador",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "memoria RAM",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "tarjeta gráfica",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "placa base",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "ventilador",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "disco duro",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "placa base",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "ventilador",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "tarjeta gráfica",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "placa base",
+  "ventilador",
+  "Componente",
+  3
+ ],
+ [
+  "placa base",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "placa base",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "placa base",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "placa base",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "ventilador",
+  "fuente de alimentación",
+  "Componente",
+  3
+ ],
+ [
+  "ventilador",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "ventilador",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "ventilador",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "fuente de alimentación",
+  "disipador",
+  "Componente",
+  3
+ ],
+ [
+  "fuente de alimentación",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "fuente de alimentación",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "disipador",
+  "batería",
+  "Componente",
+  3
+ ],
+ [
+  "disipador",
+  "tarjeta de red",
+  "Componente",
+  3
+ ],
+ [
+  "batería",
+  "tarjeta de red",
+  "Componente",
+  3
+ ]
+]

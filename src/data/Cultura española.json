@@ -1,0 +1,1082 @@
+[
+ [
+  "tortilla de patatas",
+  "croquetas",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "patatas bravas",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "aceitunas",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "calamares",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "jamón ibérico",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "tortilla de patatas",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "patatas bravas",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "aceitunas",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "calamares",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "jamón ibérico",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "croquetas",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "aceitunas",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "calamares",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "jamón ibérico",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "patatas bravas",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "calamares",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "jamón ibérico",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "aceitunas",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "calamares",
+  "jamón ibérico",
+  "Tapas",
+  1
+ ],
+ [
+  "calamares",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "calamares",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "calamares",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "calamares",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "jamón ibérico",
+  "ensaladilla rusa",
+  "Tapas",
+  1
+ ],
+ [
+  "jamón ibérico",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "jamón ibérico",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "jamón ibérico",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "ensaladilla rusa",
+  "boquerones",
+  "Tapas",
+  1
+ ],
+ [
+  "ensaladilla rusa",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "ensaladilla rusa",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "boquerones",
+  "pan con tomate",
+  "Tapas",
+  1
+ ],
+ [
+  "boquerones",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "pan con tomate",
+  "gambas al ajillo",
+  "Tapas",
+  1
+ ],
+ [
+  "Fallas",
+  "Sanfermines",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Tomatina",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Feria de Abril",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Carnaval de Cádiz",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Rocío",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Fallas",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Tomatina",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Feria de Abril",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Carnaval de Cádiz",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Rocío",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sanfermines",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Feria de Abril",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Carnaval de Cádiz",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Rocío",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Tomatina",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "Carnaval de Cádiz",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "Rocío",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Feria de Abril",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Carnaval de Cádiz",
+  "Rocío",
+  "Fiesta",
+  2
+ ],
+ [
+  "Carnaval de Cádiz",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Carnaval de Cádiz",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Carnaval de Cádiz",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Carnaval de Cádiz",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Rocío",
+  "Semana Santa",
+  "Fiesta",
+  2
+ ],
+ [
+  "Rocío",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Rocío",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Rocío",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Semana Santa",
+  "Sant Jordi",
+  "Fiesta",
+  2
+ ],
+ [
+  "Semana Santa",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Semana Santa",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sant Jordi",
+  "San Isidro",
+  "Fiesta",
+  2
+ ],
+ [
+  "Sant Jordi",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "San Isidro",
+  "Noche de San Juan",
+  "Fiesta",
+  2
+ ],
+ [
+  "Alhambra",
+  "Sagrada Familia",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Mezquita de Córdoba",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Acueducto de Segovia",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Giralda",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Puerta de Alcalá",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alhambra",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Mezquita de Córdoba",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Acueducto de Segovia",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Giralda",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Puerta de Alcalá",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Sagrada Familia",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Acueducto de Segovia",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Giralda",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Puerta de Alcalá",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Mezquita de Córdoba",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Giralda",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Puerta de Alcalá",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Acueducto de Segovia",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Giralda",
+  "Puerta de Alcalá",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Giralda",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Giralda",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Giralda",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Giralda",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Puerta de Alcalá",
+  "Museo del Prado",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Puerta de Alcalá",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Puerta de Alcalá",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Puerta de Alcalá",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Museo del Prado",
+  "Catedral de Santiago",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Museo del Prado",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Museo del Prado",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Catedral de Santiago",
+  "Alcázar de Toledo",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Catedral de Santiago",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Alcázar de Toledo",
+  "Palacio Real de Madrid",
+  "Patrimonio",
+  2
+ ],
+ [
+  "Velázquez",
+  "Goya",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Picasso",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Dalí",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Miró",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Sorolla",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Velázquez",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Picasso",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Dalí",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Miró",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Sorolla",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Goya",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Dalí",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Miró",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Sorolla",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Picasso",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "Miró",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "Sorolla",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Dalí",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Miró",
+  "Sorolla",
+  "Arte",
+  3
+ ],
+ [
+  "Miró",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Miró",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Miró",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Miró",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Sorolla",
+  "El Greco",
+  "Arte",
+  3
+ ],
+ [
+  "Sorolla",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "Sorolla",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Sorolla",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "El Greco",
+  "Zurbarán",
+  "Arte",
+  3
+ ],
+ [
+  "El Greco",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "El Greco",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Zurbarán",
+  "Murillo",
+  "Arte",
+  3
+ ],
+ [
+  "Zurbarán",
+  "Juan Gris",
+  "Arte",
+  3
+ ],
+ [
+  "Murillo",
+  "Juan Gris",
+  "Arte",
+  3
+ ]
+]
